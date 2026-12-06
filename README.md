@@ -58,8 +58,14 @@ python3 -m http.server 8000
 
 ## Deploying
 
-It's a static site — drop the folder on GitHub Pages, Netlify, Vercel, or any
-web hosting and it works as-is.
+GitHub Actions builds a `linux/arm64` image on every push to `main` and pushes
+it to `ghcr.io/givilamer2/glm.portfolio:<full-commit-sha>`. The deployment
+lives in [`givilamer2/oracle-vm`](https://github.com/givilamer2/oracle-vm):
+Argo CD pins the image tag in `apps/glm-portfolio/`, and the site is served at
+https://glm.portfolio.jiaqiz.duckdns.org via Caddy.
+
+To release a change: edit, commit to `main`, push — then bump the pinned SHA in
+`oracle-vm/apps/glm-portfolio/deployment.yaml` and push that repo.
 
 ## Map data
 
