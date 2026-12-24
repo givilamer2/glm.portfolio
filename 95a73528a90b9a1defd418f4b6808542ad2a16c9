@@ -1,0 +1,8 @@
+AI-Family: GLM
+AI-Model: zai/GLM-5.3-NVFP4
+AI-Harness: t3-code
+AI-Provider-Instance: opencode
+AI-Confidence: high-inferred
+AI-Source: t3-run:run:thread:0a44c848-13c6-455c-99d4-40520c69f5bc:ordinal:1
+AI-Commit-Trailer: yes
+AI-Original-Commit: 686c77c145375de07e869eed5ea13e45ab8dde67
