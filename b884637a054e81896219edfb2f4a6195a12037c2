@@ -1,0 +1,7 @@
+AI-Family: GLM
+AI-Model: zai/GLM-5.3-NVFP4
+AI-Harness: opencode
+AI-Confidence: exact
+AI-Source: opencode-session:ses_db438e425ffeS4JP6IVl21xC82
+AI-Commit-Trailer: yes
+AI-Original-Commit: 949a3770701e4215220caee35e27600082fb32d4
